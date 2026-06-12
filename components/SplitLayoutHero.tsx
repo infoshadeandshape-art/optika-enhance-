@@ -66,7 +66,10 @@ const SplitLayoutHero = ({
             </Tagline>
 
             {/* Main Heading */}
-            <Headline theme={theme} className=" max-w-[350px] 2xl:max-w-[clamp(460px,36vw,620px)]">
+            {/* Narrow editorial measure: max-w-xs keeps the stacked uppercase
+                lines tight, paired with a smaller fluid display size so the
+                longest single words never overflow the measure */}
+            <Headline theme={theme} className=" max-w-xs text-[clamp(30px,calc(19px+1.8vw),52px)]">
               {heading}
             </Headline>
             {subHeading && (<p className="text-black/80 font-inter mt-4 2xl:mt-8 mb-16">
