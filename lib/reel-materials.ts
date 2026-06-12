@@ -29,7 +29,7 @@ const LENS_MATERIAL_MOBILE = new THREE.MeshPhysicalMaterial({
   roughness: 0.12,
   envMapIntensity: 0,
   transparent: true,
-  opacity: 0.35,
+  opacity: 0.5,
   clearcoat: 0.6,
   clearcoatRoughness: 0.2,
   side: THREE.DoubleSide,
@@ -37,7 +37,9 @@ const LENS_MATERIAL_MOBILE = new THREE.MeshPhysicalMaterial({
 });
 
 const FRAME_MATERIAL_MOBILE = new THREE.MeshStandardMaterial({
-  color: new THREE.Color(0x3a3a4a),
+  // Light gunmetal silver: dark frame colors have no contrast against the
+  // black intro gradient without the HDR env map
+  color: new THREE.Color(0xaab2bd),
   metalness: 0.35,
   roughness: 0.35,
   envMapIntensity: 0,

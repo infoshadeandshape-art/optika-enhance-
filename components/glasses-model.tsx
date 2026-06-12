@@ -84,7 +84,7 @@ function Model({ groupRef }: { groupRef: React.RefObject<THREE.Group> }) {
   const [scale, setScale] = useState(0.45);
 
   useLayoutEffect(() => {
-    const handleResize = () => setScale(isMobileViewport() ? 0.3 : 0.45);
+    const handleResize = () => setScale(isMobileViewport() ? 0.34 : 0.45);
 
     handleResize();
 
@@ -219,9 +219,11 @@ function Scene({ isVisible, reducedMotion = false }: SceneProps) {
 
       const scrub = reduced ? 0.3 : mobile ? 0.75 : 1;
 
-      const philoPx = mobile ? -0.5 : -1.6;
+      // On mobile, center the model horizontally and anchor it below the
+      // copy so it is fully on-screen instead of clipped at the left edge
+      const philoPx = mobile ? 0 : -1.6;
 
-      const philoPy = mobile ? -0.5 : 0;
+      const philoPy = mobile ? -1.1 : 0;
 
       // On mobile the innovation stage centers the model between the
       // headline (top) and the paragraph + CTA (bottom)
@@ -565,6 +567,16 @@ function Scene({ isVisible, reducedMotion = false }: SceneProps) {
       />
 
       <directionalLight ref={rimRef} position={[0, -10, -10]} intensity={0.6} />
+
+      {/* Mobile-only lighting: an even hemisphere fill plus a camera-facing
+          key light so the frame is always lit from the front without the
+          HDR env map */}
+      {isMobile && (
+        <>
+          <hemisphereLight args={[0xffffff, 0x53565e, 1.1]} />
+          <directionalLight position={[0, 0, 5]} intensity={1.3} />
+        </>
+      )}
 
       {/* The HDR studio environment is desktop-only: mobile materials are
           tuned for plain lights, and skipping the remote HDR fetch keeps the
