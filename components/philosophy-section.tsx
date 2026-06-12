@@ -8,7 +8,7 @@ export function PhilosophySection() {
 
         <div className="reel-stage-copy-intro reel-stage-copy-start max-w-lg lg:mt-16">
           <p
-            className="gs-scene-1-title lg:ml-3 text-gray-300 gs-dynamic-text mb-4 2xl:mb-8 w-full font-playfair text-[clamp(15px,calc(13px+0.4vw),20px)] font-medium leading-[1.36] tracking-[0.11em]"
+            className="gs-scene-1-title lg:ml-3 text-gray-300 gs-dynamic-text mb-4 2xl:mb-8 w-full font-playfair text-[clamp(13px,calc(12px+0.25vw),16px)] font-medium leading-[1.36] tracking-[0.11em]"
             style={{
 
               opacity: 0,
@@ -17,7 +17,7 @@ export function PhilosophySection() {
           WELCOME TO OPTIKA
           </p>
           <h2
-            className="gs-scene-1-title gs-dynamic-text max-w-none lg:max-w-md 2xl:max-w-none 2xl:mb-8 mb-4 w-full font-inter text-[clamp(32px,calc(16px+3vw),72px)] font-bold uppercase leading-[0.98] tracking-[-0.04em]"
+            className="gs-scene-1-title gs-dynamic-text max-w-none lg:max-w-md 2xl:max-w-none 2xl:mb-8 mb-4 w-full font-inter text-[clamp(30px,calc(15px+2.1vw),54px)] font-bold uppercase leading-[0.98] tracking-[-0.04em]"
             style={{
               color: "#ffffff",
               opacity: 0, 
@@ -27,7 +27,7 @@ export function PhilosophySection() {
           </h2>
 
           <p
-            className="gs-scene-1-p text-gray-300 gs-dynamic-text-light 2xl:mb-16 mb-8 max-w-[50ch] font-inter text-[clamp(16px,calc(14px+0.35vw),20px)] font-medium leading-[1.6] tracking-[0.02em] lg:pr-[84px]"
+            className="gs-scene-1-p text-gray-300 gs-dynamic-text-light 2xl:mb-16 mb-8 max-w-[50ch] font-inter text-[clamp(15px,calc(13.5px+0.2vw),17px)] font-medium leading-[1.5] tracking-[0.02em] lg:pr-[84px]"
             style={{
 
               opacity: 0,
