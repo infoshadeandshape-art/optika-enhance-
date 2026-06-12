@@ -18,7 +18,7 @@ export function InnovationSection({ onComplete }: { onComplete?: () => void }) {
               Our Value
             </p>
             <h2
-              className="gs-scene-3-title gs-dynamic-text 2xl:mb-8 mb-4 font-inter !text-white 2xl:text-[64px] xl:text-[56px] lg:text-[48px] text-[32px] font-bold uppercase leading-[1.2] tracking-[-0.04em]"
+              className="gs-scene-3-title gs-dynamic-text 2xl:mb-8 mb-4 font-inter !text-white 2xl:text-[clamp(56px,4.2vw,72px)] xl:text-[56px] lg:text-[48px] text-[32px] font-bold uppercase leading-[1.2] tracking-[-0.04em]"
             >
               Commitment to Excellence
             </h2>

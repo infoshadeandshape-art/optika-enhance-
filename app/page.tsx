@@ -183,7 +183,7 @@ export default function Home() {
             <LensCategoriesSection />
           </Reveal>
           <Reveal delay={80}>
-            <Solutions className="px-6 lg:px-26 xl:px-32 2xl:px-50" />
+            <Solutions className="px-6 lg:px-26 xl:px-32 2xl:px-[clamp(120px,10.4vw,200px)]" />
           </Reveal>
           <Reveal>
             <PerformanceSection />
