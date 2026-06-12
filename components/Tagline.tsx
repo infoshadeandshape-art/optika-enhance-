@@ -34,7 +34,7 @@ const Tagline = ({
 
   return (
 
-    <p className={`font-helvetica text-[clamp(10px,calc(9px+0.2vw),13px)] tracking-[0.25em] font-medium uppercase    mb-4 2xl:mb-6 ${themeClasses} ${className}`}>
+    <p className={`font-helvetica text-[clamp(10px,calc(9px+0.15vw),12px)] tracking-[0.25em] font-medium uppercase    mb-4 2xl:mb-6 ${themeClasses} ${className}`}>
       {content}
     </p>
   );

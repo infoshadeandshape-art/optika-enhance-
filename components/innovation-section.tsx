@@ -13,12 +13,12 @@ export function InnovationSection({ onComplete }: { onComplete?: () => void }) {
           {/* Mobile: tagline + headline pinned to the top of the stage */}
           <div className="w-full">
             <p
-              className="gs-scene-3-sub text-gray-100 2xl:mb-8 mb-4 font-playfair text-[clamp(15px,calc(13px+0.4vw),20px)] font-medium uppercase leading-[1.36] tracking-[0.11em]"
+              className="gs-scene-3-sub text-gray-100 2xl:mb-8 mb-4 font-playfair text-[clamp(13px,calc(12px+0.25vw),16px)] font-medium uppercase leading-[1.36] tracking-[0.11em]"
             >
               Our Value
             </p>
             <h2
-              className="gs-scene-3-title gs-dynamic-text 2xl:mb-8 mb-4 font-inter !text-white text-[clamp(32px,calc(16px+3vw),72px)] font-bold uppercase leading-[1.2] tracking-[-0.04em]"
+              className="gs-scene-3-title gs-dynamic-text 2xl:mb-8 mb-4 font-inter !text-white text-[clamp(30px,calc(15px+2.1vw),54px)] font-bold uppercase leading-[1.1] tracking-[-0.04em]"
             >
               Commitment to Excellence
             </h2>
@@ -32,7 +32,7 @@ export function InnovationSection({ onComplete }: { onComplete?: () => void }) {
           {/* Mobile: paragraph + CTA anchored to the bottom of the stage */}
           <div className="w-full">
             <p
-              className="gs-scene-3-p text-gray-200 mb-6 md:mb-8 2xl:mb-16 max-w-[40ch] font-inter text-[clamp(16px,calc(14px+0.35vw),20px)] font-medium leading-[1.6] tracking-[0.02em]"
+              className="gs-scene-3-p text-gray-200 mb-6 md:mb-8 2xl:mb-16 max-w-[40ch] font-inter text-[clamp(15px,calc(13.5px+0.2vw),17px)] font-medium leading-[1.5] tracking-[0.02em]"
               style={{ color: "#d0c4b7" }}
             >
               To stand out, we provide lenses that define standards,

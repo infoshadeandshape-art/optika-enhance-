@@ -29,9 +29,9 @@ const Headline = ({
 
   // 1. Typography block ordered: Font Family -> Font Size -> Font Weight -> Line Height -> Letter Spacing -> Text Transform
   // Fully fluid display scale: one clamp() that grows continuously from
-  // 32px on phones to 72px at 1920 with no breakpoint jumps. text-balance
+  // 28px on phones to 48px at 1920 with no breakpoint jumps. text-balance
   // keeps multi-line headlines evenly ragged.
-  const typographyClasses = `font-inter text-[clamp(32px,calc(20px+2.6vw),72px)] font-bold leading-[0.98] tracking-[-0.03em] uppercase text-balance`;
+  const typographyClasses = `font-inter text-[clamp(28px,calc(18px+1.6vw),48px)] font-bold leading-[0.98] tracking-[-0.03em] uppercase text-balance`;
 
   // 2. Functional layout/spacing classes
   const spacingClasses = 'mb-4 2xl:mb-6 relative z-10';
