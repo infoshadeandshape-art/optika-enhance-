@@ -1,6 +1,15 @@
 /** Cached result — one lightweight canvas probe per session (no THREE.WebGLRenderer). */
 let cached: boolean | null = null;
 
+/**
+ * Probe for WebGL2 specifically: modern three.js only creates WebGL2
+ * contexts, so a WebGL1-only environment (old or blocklisted GPU drivers,
+ * some VMs and remote desktops) must be treated as not capable.
+ *
+ * Falling back to WebGL1 here previously reported capable=true and
+ * THREE.WebGLRenderer then crashed with "Failed to create a WebGL2
+ * context" when the reel intro mounted.
+ */
 export function probeWebGL(): boolean {
   if (cached !== null) return cached;
   if (typeof window === "undefined") return false;
@@ -13,11 +22,7 @@ export function probeWebGL(): boolean {
       failIfMajorPerformanceCaveat: false,
       powerPreference: "default",
     };
-    const gl =
-      canvas.getContext("webgl2", attrs) ??
-      canvas.getContext("webgl", attrs) ??
-      // Legacy WebKit only exposes WebGL 1 under this experimental name
-      (canvas.getContext("experimental-webgl", attrs) as WebGLRenderingContext | null);
+    const gl = canvas.getContext("webgl2", attrs);
     if (!gl) {
       cached = false;
       return false;
