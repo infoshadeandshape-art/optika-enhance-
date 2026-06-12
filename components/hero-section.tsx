@@ -29,7 +29,7 @@ const defaultConfig: Partial<HeroProps> = {
 
 // Sensible layout fallbacks — callers override these via config
 const LAYOUT_DEFAULTS = {
-  sectionClassName: 'lg:px-24 2xl:px-36 relative min-h-[70vh] [70vh] w-full overflow-hidden px-6',
+  sectionClassName: 'lg:px-24 2xl:px-[clamp(112px,7.5vw,160px)] relative min-h-[70vh] w-full overflow-hidden px-6',
   containerClassName: 'relative mx-auto flex h-screen  2xl:h-[70vh] items-end justify-end  ml-0 px-0 sm:px-8 md:px-16 lg:px-24 xl:px-32 ',
   containerStyle: { bottom: '8vh' } as React.CSSProperties,
   textContainerClassName: 'z-10 flex flex-col   justify-center py-8 md:py-0 pl-0 lg:mr-16 lg:mb-6 2xl:mb-0 2xl:pl-0 2xl:mr-50 lg:py-0',

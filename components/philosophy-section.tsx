@@ -17,7 +17,7 @@ export function PhilosophySection() {
           WELCOME TO OPTIKA
           </p>
           <h2
-            className="gs-scene-1-title gs-dynamic-text max-w-none lg:max-w-md 2xl:max-w-none 2xl:mb-8 mb-4 w-full font-inter 2xl:text-[64px] xl:text-[56px] lg:text-[48px] text-[32px] font-bold uppercase leading-[0.98] tracking-[-0.04em]"
+            className="gs-scene-1-title gs-dynamic-text max-w-none lg:max-w-md 2xl:max-w-none 2xl:mb-8 mb-4 w-full font-inter 2xl:text-[clamp(56px,4.2vw,72px)] xl:text-[56px] lg:text-[48px] text-[32px] font-bold uppercase leading-[0.98] tracking-[-0.04em]"
             style={{
               color: "#ffffff",
               opacity: 0, 

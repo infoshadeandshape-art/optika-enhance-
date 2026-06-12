@@ -15,7 +15,7 @@ interface Props {
 // Map size presets to responsive font-size classes across device tiers
 const sizeMap: Record<DescriptionSize, string> = {
   sm: 'text-[13px] md:text-[14px] 2xl:text-[14px]',
-  md: 'text-[14px] md:text-[16px] 2xl:text-[18px]',
+  md: 'text-[14px] md:text-[16px] 2xl:text-[clamp(17px,1.2vw,20px)]',
 };
 
 const Description = ({
