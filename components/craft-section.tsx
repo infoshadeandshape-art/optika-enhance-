@@ -19,7 +19,7 @@ export function CraftSection() {
             </span>
           </div>
           <h2
-            className="gs-scene-2-title gs-dynamic-text mb-4 2xl:mb-8 font-inter 2xl:text-[64px] xl:text-[56px] lg:text-[48px] text-[32px] font-bold uppercase leading-[0.98] tracking-[-0.04em]"
+            className="gs-scene-2-title gs-dynamic-text mb-4 2xl:mb-8 font-inter 2xl:text-[clamp(56px,4.2vw,72px)] xl:text-[56px] lg:text-[48px] text-[32px] font-bold uppercase leading-[0.98] tracking-[-0.04em]"
             style={{
               maxWidth: "20ch",
               color: "#1a1a2e",

@@ -43,7 +43,7 @@ const SplitLayoutHero = ({
   const wrapperClass = contentClassName || defaultSpacing;
 
   return (
-    <section id={id} className={`relative z-10 w-full  ${className}`} style={{ willChange: 'transform' }}>
+    <section id={id} className={`relative z-10 w-full  ${className}`}>
       <div className="grid min-h-screen grid-cols-1 lg:grid-cols-2">
         {/* Image Side */}
         <div className={`relative min-h-[50vh] w-full lg:min-h-screen ${reverseLayout ? 'lg:order-2' : ''}`}>
@@ -66,7 +66,7 @@ const SplitLayoutHero = ({
             </Tagline>
 
             {/* Main Heading */}
-            <Headline theme={theme} className=" max-w-[350px] 2xl:max-w-[500px]">
+            <Headline theme={theme} className=" max-w-[350px] 2xl:max-w-[clamp(460px,36vw,620px)]">
               {heading}
             </Headline>
             {subHeading && (<p className="text-black/80 font-inter mt-4 2xl:mt-8 mb-16">
