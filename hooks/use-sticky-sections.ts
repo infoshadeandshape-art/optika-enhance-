@@ -18,6 +18,10 @@ export function useStickySections(isReady: boolean = true) {
 
     gsap.registerPlugin(ScrollTrigger)
 
+    // Skip expensive global refreshes when mobile browser chrome shows/hides
+    // while scrolling - heights barely change and the refreshes cause jank
+    ScrollTrigger.config({ ignoreMobileResize: true })
+
     // Match media query to ensure the pinning is desktop-only (>= 1024px)
     // On smaller screens, standard vertical layout is preserved to prevent content overlap or truncation.
     const mm = gsap.matchMedia()
@@ -44,6 +48,9 @@ export function useStickySections(isReady: boolean = true) {
           pin: true,
           pinSpacing: false,
           invalidateOnRefresh: true,
+          // Apply the pin slightly early so fast scrolling never shows a
+          // one-frame jump as the section locks into place
+          anticipatePin: 1,
         })
 
 
