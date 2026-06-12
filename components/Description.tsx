@@ -15,7 +15,7 @@ interface Props {
 // Map size presets to responsive font-size classes across device tiers
 const sizeMap: Record<DescriptionSize, string> = {
   sm: 'text-[13px] md:text-[14px] 2xl:text-[14px]',
-  md: 'text-[14px] md:text-[16px] 2xl:text-[clamp(17px,1.2vw,20px)]',
+  md: 'text-[clamp(14px,calc(12.5px+0.4vw),19px)]',
 };
 
 const Description = ({
@@ -33,7 +33,7 @@ const Description = ({
   }
 
   // 1. Typography block ordered: Font Family -> Font Size -> Font Weight -> Line Height -> Letter Spacing
-  const typographyClasses = `font-inter ${sizeMap[size]} font-medium leading-[1.5] tracking-[0.02em]`;
+  const typographyClasses = `font-inter ${sizeMap[size]} font-medium leading-[1.6] tracking-[0.02em]`;
 
   // 2. Functional layout/spacing block
   const spacingClasses = `mb-8 whitespace-pre-wrap ${maxWidth}`;

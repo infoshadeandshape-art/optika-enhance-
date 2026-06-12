@@ -28,9 +28,10 @@ const Headline = ({
 
 
   // 1. Typography block ordered: Font Family -> Font Size -> Font Weight -> Line Height -> Letter Spacing -> Text Transform
-  // 2xl spans 1440-1920+ in this project, so the wide-screen size is fluid:
-  // ~60px at 1440 scaling up to 72px at 1920 instead of one fixed step
-  const typographyClasses = `font-inter text-[32px] md:text-[40px] 2xl:text-[clamp(52px,4.2vw,72px)] font-bold leading-[0.98] tracking-[-0.03em] uppercase`;
+  // Fully fluid display scale: one clamp() that grows continuously from
+  // 32px on phones to 72px at 1920 with no breakpoint jumps. text-balance
+  // keeps multi-line headlines evenly ragged.
+  const typographyClasses = `font-inter text-[clamp(32px,calc(20px+2.6vw),72px)] font-bold leading-[0.98] tracking-[-0.03em] uppercase text-balance`;
 
   // 2. Functional layout/spacing classes
   const spacingClasses = 'mb-4 2xl:mb-6 relative z-10';
